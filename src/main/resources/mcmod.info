@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Add Engine and Many Machines",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://minecraft.curseforge.com/projects/akuto-engine",
+		"updateUrl": "https://raw.githubusercontent.com/akuto2/akutoengine/master/AkutoEngine-Update.json",
+		"authorList": ["akuto2"],
+		"credits": "",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": ["AkutoLib", "BuildCraft|Energy"],
+		"dependencies": ["AkutoLib", "BuildCraft|Energy"],
+		"dependants": [],
+		"useDependencyInformation": true
+	}]
+}
